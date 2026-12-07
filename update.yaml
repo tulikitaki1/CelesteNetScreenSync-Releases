@@ -1,8 +1,8 @@
 CelesteNetScreenSync:
   Name: CelesteNetScreenSync
-  Version: 1.11.0
-  LastUpdate: 1796610582
-  URL: https://github.com/tulikitaki1/CelesteNetScreenSync-Releases/releases/download/v1.11.0/CelesteNetScreenSync.zip
+  Version: 1.12.0
+  LastUpdate: 1796616479
+  URL: https://github.com/tulikitaki1/CelesteNetScreenSync-Releases/releases/download/v1.12.0/CelesteNetScreenSync.zip
   xxHash:
-    - e073cb10a65146d8
+    - 8a265b4397096f13
   MirrorName: GitHub (tulikitaki1)
